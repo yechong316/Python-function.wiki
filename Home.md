@@ -134,4 +134,4 @@ $ rpm -qa | grep gcc
 E: Unable to correct problems, you have held broken packages.
 
 
-
+未完待续
