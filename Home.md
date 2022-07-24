@@ -3,12 +3,7 @@ docker run -v /home:/local -d -p 007:8080 ef77e359dc6a sleep 99d
 docker exec -it f49f3cacfd626f966ae9077318e71adcc02bb6288437dc3e3d21885fd900fa17 /bin/bash
 220844861b2f ---faq模型
 
-# 商业转载请联系作者获得授权，非商业转载请注明出处。
-# For commercial use, please contact the author for authorization. For non-commercial use, please indicate the source.
-# 协议(License)：署名-非商业性使用-相同方式共享 4.0 国际 (CC BY-NC-SA 4.0)
-# 作者(Author)：潘少
-# 链接(URL)：https://strikefreedom.top/archives/migrate-docker-installation-directory
-# 来源(Source)：Strike Freedom
+
 
 docker info | grep "Docker Root Dir"
 'attention_mask'
@@ -32,9 +27,7 @@ ImportError: /home/govid/miniconda3/envs/paddle-inference/lib/python3.7/site-pac
 
 
 
-===========
-= Summary =
-===========
+
 
 Driver:   Not Selected
 Toolkit:  Installed in /usr/local/cuda-11.2/
